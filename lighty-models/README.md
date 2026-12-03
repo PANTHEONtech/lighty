@@ -56,7 +56,7 @@ my-model/pom.xml
     <parent>
         <groupId>io.lighty.core</groupId>
         <artifactId>lighty-binding-parent</artifactId>
-        <version>25.0.0-SNAPSHOT</version>
+        <version>${project.version}</version>
         <relativePath/>
     </parent>
 

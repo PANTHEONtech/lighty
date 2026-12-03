@@ -29,13 +29,13 @@ To build and start the lighty.io RNC application in the local environment, follo
    `mvn clean install -pl :lighty-rnc-app -am`
 
 2. Unpack the application ZIP distribution created in the _lighty-rnc-app/target_ called
-   `lighty-rnc-app-<version>-bin.zip`
+   `lighty-rnc-app-${project.version}-bin.zip`
    
 3. Start the application by running it's _.jar_ file:  
-   `java -jar lighty-rnc-app-<version>.jar`
+   `java -jar lighty-rnc-app-${project.version}.jar`
    
 4. To start the application with custom lighty configuration, use arg `-c`:
-   `java -jar lighty-rnc-app-<version>.jar -c /path/to/config-file`
+   `java -jar lighty-rnc-app-${project.version}.jar -c /path/to/config-file`
 
    To extend lighty modules time-out use `"modules": { "moduleTimeoutSeconds": SECONDS },` property inside JSON configuration. This property increases the time after which the exception is thrown if the module is not successfully initialized by then (Default 60).
    Example configuration files are located on following folder [example-config](lighty-rnc-app-docker/example-config).
@@ -208,10 +208,10 @@ JAVA_OPTS = -Dcom.sun.management.jmxremote
              -Dcom.sun.management.jmxremote.rmi.port=<JMX_PORT>
              -Djava.rmi.server.hostname=127.0.0.1
 ```
-Then run `java $JAVA_OPTS -jar lighty-rnc-app-<version> ...`
+Then run `java $JAVA_OPTS -jar lighty-rnc-app-${project.version}.jar ...`
 
 If you want to completely disable logger JMX option run application with following JAVA_OPTS
-`java -Dlog4j2.disable.jmx=true -jar lighty-rnc-app-<version> ...`
+`java -Dlog4j2.disable.jmx=true -jar lighty-rnc-app-${project.version}.jar ...`
 
 ### Connecting JMX client to application running in docker
 1. If we want to be able to connect the JMX, we need to start the app with JAVA_OPTS, as described in the

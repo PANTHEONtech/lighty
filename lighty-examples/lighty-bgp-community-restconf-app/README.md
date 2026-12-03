@@ -21,9 +21,9 @@ To build the application issue the following:
 To start the application, follow these steps:
 1. Build the application
 2. Move to `target` directory
-3. Unzip application distribution `unzip lighty-bgp-community-restconf-app-<VERSION>-bin.zip`
-4. Move to unzipped application directory `lighty-bgp-community-restconf-app-<VERSION>`
-5. Start the application `java -jar lighty-bgp-community-restconf-app-<VERSION>.jar`
+3. Unzip application distribution `unzip lighty-bgp-community-restconf-app-${project.version}-bin.zip`
+4. Move to unzipped application directory `lighty-bgp-community-restconf-app-${project.version}`
+5. Start the application `java -jar lighty-bgp-community-restconf-app-${project.version}.jar`
 
 ## Postman collection
 

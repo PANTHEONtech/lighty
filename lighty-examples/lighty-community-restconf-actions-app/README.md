@@ -19,13 +19,13 @@ build the root project: ```mvn clean install```
 
 ### Start this demo example
 * build the project using ```mvn clean install```
-* go to target directory ```cd lighty-examples/lighty-community-restconf-dom-actions-app/target``` 
-* unzip example application bundle ```unzip  lighty-community-restconf-dom-actions-app-<VERSION>-bin.zip```
-* go to unzipped application directory ```cd lighty-community-restconf-dom-actions-app-<VERSION>```
-* start controller example controller application ```java -jar lighty-community-restconf-domo-actions-app-<VERSION>.jar``` 
+* go to target directory ```cd lighty-examples/lighty-community-restconf-actions-app/target``` 
+* unzip example application bundle ```unzip  lighty-community-restconf-actions-app-${project.version}-bin.zip```
+* go to unzipped application directory ```cd lighty-community-restconf-actions-app-${project.version}```
+* start controller example controller application ```java -jar lighty-community-restconf-actions-app-${project.version}.jar``` 
 
 ### Test example application
-Once example application has been started using command ```java -jar lighty-community-restconf-dom-actions-app-<VERSION>.jar``` 
+Once example application has been started using command ```java -jar lighty-community-restconf-actions-app-${project.version}.jar``` 
 RESTCONF web interface is available at URL ```http://localhost:8888/restconf/*```
 
 ##### URLs to start with
@@ -93,7 +93,7 @@ URL for OpenApi: https://datatracker.ietf.org/doc/html/rfc8040
 
 ### Use custom config files
 There are two separated config files: for NETCONF SBP single node and for cluster.
-`java -jar lighty-community-restconf-dom-actions-app-<VERSION>.jar /path/to/singleNodeConfig.json`
+`java -jar lighty-community-restconf-actions-app-${project.version}.jar /path/to/singleNodeConfig.json`
 
 Example configuration for single node is [here](src/main/assembly/resources/sampleConfigSingleNode.json)
 
