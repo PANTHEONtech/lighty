@@ -103,6 +103,7 @@ class ConverterUtilsTest extends AbstractCodecTest {
     }
 
     @Test
+    @SuppressWarnings("removal")
     void testLoadRpc() {
         Optional<? extends RpcDefinition> loadedRpc = ConverterUtils.loadRpc(
                 this.effectiveModelContext, LEAF_RPC_QNAME);
@@ -112,6 +113,7 @@ class ConverterUtilsTest extends AbstractCodecTest {
     }
 
     @Test
+    @SuppressWarnings("removal")
     void testLoadNotification() {
         final Optional<? extends NotificationDefinition> loadNotification =
                 ConverterUtils.loadNotification(this.effectiveModelContext, NOTIFICATION_QNAME);
