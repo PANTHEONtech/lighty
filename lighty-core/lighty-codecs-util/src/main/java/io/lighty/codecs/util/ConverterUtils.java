@@ -54,7 +54,10 @@ public final class ConverterUtils {
      * @param rpcQName              {@link QName} of the RPC
      * @return {@link Optional} representation of the {@link RpcDefinition}
      * @see QName
+     * @deprecated This method is scheduled for removal in 26.0.0. Look up the {@link Module} in the
+     *     {@link EffectiveModelContext} and search {@link Module#getRpcs()} instead.
      */
+    @Deprecated(since = "25.0.0", forRemoval = true)
     public static Optional<? extends RpcDefinition> loadRpc(final EffectiveModelContext effectiveModelContext,
             final QName rpcQName) {
         Optional<Module> findModule = findModule(effectiveModelContext, rpcQName);
@@ -70,7 +73,10 @@ public final class ConverterUtils {
      * @param effectiveModelContext to be used
      * @param notificationQname     yang RPC name
      * @return {@link Optional} of {@link SchemaNode}
+     * @deprecated This method is scheduled for removal in 26.0.0. Look up the {@link Module} in the
+     *     {@link EffectiveModelContext} and search {@link Module#getNotifications()} instead.
      */
+    @Deprecated(since = "25.0.0", forRemoval = true)
     public static Optional<? extends NotificationDefinition> loadNotification(
             final EffectiveModelContext effectiveModelContext, final QName notificationQname) {
         Optional<Module> findModule = findModule(effectiveModelContext, notificationQname);
