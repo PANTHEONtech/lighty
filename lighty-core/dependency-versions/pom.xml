@@ -109,7 +109,7 @@
             <dependency>
                 <groupId>org.jcommander</groupId>
                 <artifactId>jcommander</artifactId>
-                <version>1.85</version>
+                <version>3.0</version>
             </dependency>
             <dependency>
                 <groupId>org.skyscreamer</groupId>
