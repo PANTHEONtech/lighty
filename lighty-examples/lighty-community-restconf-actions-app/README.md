@@ -35,7 +35,7 @@ In this example you invoke an action operating on the container "device" defined
 [example-data-center](../../lighty-models/test/lighty-example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
 YANG model. In the input you specify "start-at" value.
 The input value is passed as is by action's
-[implementation](./src/main/java/io/lighty/examples/controllers/actions/dom/DeviceStartActionImpl.java)
+[implementation](./src/main/java/io/lighty/examples/actionsapp/dom/DeviceStartActionImpl.java)
 to output's "start-finished-at" value.
 No data are modified during the execution. The implementation is using DOM API.
 
@@ -63,7 +63,7 @@ In this example you invoke an action operating on the list "reset" defined by
 [example-data-center](../../lighty-models/test/lighty-example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
 YANG model. In the input you specify "reset-at" value.
 The input value is passed as is by action's
-[implementation](./src/main/java/io/lighty/examples/controllers/actions/binding/ServerResetActionImpl.java)
+[implementation](./src/main/java/io/lighty/examples/actionsapp/binding/ServerResetActionImpl.java)
 to output's "reset-finished-at" value.
 No data are modified during the execution. The implementation is using binding API.
 

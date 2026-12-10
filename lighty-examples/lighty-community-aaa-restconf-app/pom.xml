@@ -27,7 +27,7 @@
     <properties>
         <!-- Used for running ODL retconf tests in Jenkins. -->
         <application.attach.zip>true</application.attach.zip>
-        <application.main.class>io.lighty.kit.examples.community.aaa.restconf.Main</application.main.class>
+        <application.main.class>io.lighty.examples.aaarestconfapp.Main</application.main.class>
 
         <maven.deploy.skip>true</maven.deploy.skip>
     </properties>
