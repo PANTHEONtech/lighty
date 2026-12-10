@@ -29,7 +29,7 @@
     <dependencies>
         <!--Tests-->
         <dependency>
-            <groupId>io.lighty.kit.examples.controllers</groupId>
+            <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-community-aaa-restconf-app</artifactId>
             <version>${project.version}</version>
             <scope>test</scope>

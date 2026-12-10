@@ -15,7 +15,7 @@
         <relativePath>../../lighty-core/lighty-app-parent/pom.xml</relativePath>
     </parent>
 
-    <groupId>io.lighty.kit.examples.controllers</groupId>
+    <groupId>io.lighty.examples</groupId>
     <artifactId>lighty-guice-app</artifactId>
     <packaging>jar</packaging>
 
