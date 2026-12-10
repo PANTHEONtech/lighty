@@ -15,7 +15,7 @@ ODL core services represent MD-SAL layer, controller, DataStore, global schema c
    <dependency>
       <groupId>io.lighty.core</groupId>
       <artifactId>lighty-bom</artifactId>
-      <version>25.0.0-SNAPSHOT</version>
+      <version>${project.version}</version>
       <type>pom</type>
       <scope>import</scope>
    </dependency>
@@ -67,10 +67,10 @@ JAVA_OPTS = -Dcom.sun.management.jmxremote
              -Dcom.sun.management.jmxremote.rmi.port=<JMX_PORT>
              -Djava.rmi.server.hostname=127.0.0.1
 ```
-Then run `java $JAVA_OPTS -jar lighty-rnc-app-<version> ...`
+Then run `java $JAVA_OPTS -jar lighty-rnc-app-${project.version}.jar ...`
 
 If you want to completely disable logger JMX option, run application with following JAVA_OPTS
-`java -Dlog4j2.disable.jmx=true -jar lighty-rnc-app-<version> ...`
+`java -Dlog4j2.disable.jmx=true -jar lighty-rnc-app-${project.version}.jar ...`
 
 ### Update Logger level in runtime with JMX
 After successful start of lighty example application is able to update logger information in runtime.

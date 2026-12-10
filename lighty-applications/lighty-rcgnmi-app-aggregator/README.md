@@ -18,16 +18,16 @@ In order to build & start the RCgNMI application locally, you need:
 To build and start the RCgNMI application in your local environment, follow these steps:
 
 1. Build the application using Maven  
-    `mvn clean install -pl light-rcgnmi-app -am`
+    `mvn clean install -pl :lighty-rcgnmi-app -am`
 
 2. Unpack the application .zip distribution, created in the _lighty-rcgnmi-app/target_ location, called  
-   `lighty-rcgnmi-app-<version>-bin.zip`
+   `lighty-rcgnmi-app-${project.version}-bin.zip`
 
 3. Start the application by running it's _.jar_ file:    
-   `java -jar lighty-rcgnmi-app-<version>.jar`
+   `java -jar lighty-rcgnmi-app-${project.version}.jar`
 
 4. To start the application with a custom lighty.io configuration, use the argument _`-c`:
-   `java -jar lighty-rcgnmi-app-<version>.jar -c /path/to/config-file`
+   `java -jar lighty-rcgnmi-app-${project.version}.jar -c /path/to/config-file`
 
    To extend lighty modules time-out use `"modules": {"moduleTimeoutSeconds": SECONDS },` property inside JSON configuration. This property increases the time after which the exception is thrown if the module is not successfully initialized by then (Default 60).
    Example configuration files are located on following folder [example-config](lighty-rcgnmi-app/src/main/resources/example-config).
@@ -459,10 +459,10 @@ JAVA_OPTS = -Dcom.sun.management.jmxremote
              -Dcom.sun.management.jmxremote.rmi.port=<JMX_PORT>
              -Djava.rmi.server.hostname=127.0.0.1
 ```
-Then run `java $JAVA_OPTS -jar lighty-rcgnmi-app-<version> ...`
+Then run `java $JAVA_OPTS -jar lighty-rcgnmi-app-${project.version}.jar ...`
 
 If you want to completely disable logger JMX option run application with following JAVA_OPTS
-`java -Dlog4j2.disable.jmx=true -jar lighty-rcgnmi-app-<version> ...`
+`java -Dlog4j2.disable.jmx=true -jar lighty-rcgnmi-app-${project.version}.jar ...`
 
 ### Connecting JMX client to application running in docker
 1. If we want to be able to connect the JMX, we need to start the app with JAVA_OPTS, as described in the

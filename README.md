@@ -59,6 +59,8 @@ In order to build and install lighty.io artifacts locally, follow the steps belo
 3. __Setup maven__ - make sure you have the proper [settings.xml](https://github.com/opendaylight/odlparent/blob/master/settings.xml) in your ```~/.m2``` directory
 4. __Build & Install locally__ - by running command: ``mvn clean install -DskipTests``
 
+> **Note:** README files in this repository contain a Maven placeholder instead of the project version. The build copies them to `target/readme/` (keeping the directory layout and linked files) with the actual version filled in, so read the built copies there for copy-paste ready commands and dependency snippets. After building a single module only, refresh the copies by running `mvn -N process-resources` in the repository root.
+
 ![controller startup sequence](docs/lighty.io-controller-startup-sequence.svg)
 
 ## Migration from OpenDaylight to lighty.io

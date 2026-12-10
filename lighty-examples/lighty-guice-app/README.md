@@ -13,7 +13,7 @@ build the root project: ```mvn clean install```
 ### Start this demo example
 * build the project using ```mvn clean install```
 * go to target directory ```cd lighty-examples/lighty-guice-app/target```
-* unzip example application bundle ```unzip  lighty-guice-app-<VERSION>-bin.zip```
-* go to unzipped application directory ```cd lighty-guice-app-<VERSION>```
-* start guice example application ```java -jar lighty-guice-app-<VERSION>.jar``` or with script ```./start-controller.sh```
+* unzip example application bundle ```unzip  lighty-guice-app-${project.version}-bin.zip```
+* go to unzipped application directory ```cd lighty-guice-app-${project.version}```
+* start guice example application ```java -jar lighty-guice-app-${project.version}.jar``` or with script ```./start-controller.sh```
 

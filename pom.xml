@@ -46,6 +46,59 @@
                     <goals>deploy</goals>
                 </configuration>
             </plugin>
+            <plugin>
+                <!-- READMEs reference the project version as ${project.version}. -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>filter-readme-versions</id>
+                        <phase>process-resources</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <inherited>false</inherited>
+                        <configuration>
+                            <outputDirectory>${project.build.directory}/readme</outputDirectory>
+                            <encoding>UTF-8</encoding>
+                            <useDefaultDelimiters>false</useDefaultDelimiters>
+                            <delimiters>
+                                <delimiter>${*}</delimiter>
+                            </delimiters>
+                            <resources>
+                                <resource>
+                                    <directory>${project.basedir}</directory>
+                                    <filtering>true</filtering>
+                                    <includes>
+                                        <include>**/README.md</include>
+                                    </includes>
+                                    <excludes>
+                                        <exclude>**/target/**</exclude>
+                                        <exclude>**/.*/**</exclude>
+                                        <exclude>**/.*</exclude>
+                                        <exclude>**/*.iml</exclude>
+                                        <exclude>**/dependency-reduced-pom.xml</exclude>
+                                    </excludes>
+                                </resource>
+                                <resource>
+                                    <!-- files linked from READMEs (images, configs, models, sources...) -->
+                                    <directory>${project.basedir}</directory>
+                                    <filtering>false</filtering>
+                                    <excludes>
+                                        <exclude>**/target/**</exclude>
+                                        <exclude>**/.*/**</exclude>
+                                        <exclude>**/.*</exclude>
+                                        <exclude>**/*.iml</exclude>
+                                        <exclude>**/dependency-reduced-pom.xml</exclude>
+                                        <exclude>**/README.md</exclude>
+                                    </excludes>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
         </plugins>
     </build>
 
