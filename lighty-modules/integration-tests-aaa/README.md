@@ -1,7 +1,7 @@
 # Lighty Integration Tests
 
 This project contains some integration tests for testing OdlController, that uses community RestConf.
-Tests are located in this [directory](src/test/java/io/lighty/kit/examples/tests).
+Tests are located in this [directory](src/test/java/io/lighty/modules/aaa/tests).
 
 Tests will start OdlController with community RestConf and AAA.
 

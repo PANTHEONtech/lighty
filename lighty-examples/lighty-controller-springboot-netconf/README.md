@@ -23,7 +23,7 @@ and [jCasbin](https://github.com/casbin/jcasbin). Web layer injects spring Secur
     using internally stored uername / password credentials.
 * __Authorization__ is handled by jCasbin library using RBAC model example in combination with Spring's Method Security.
   - [authorization model definition](src/main/resources/data/security/authz_model.conf)
-  - [authorization policy definition](src/main/resources/data/security/authz_policy.conf)
+  - [authorization policy definition](src/main/resources/data/security/authz_policy.csv)
 
 ### Users available
 This demo requires username / password access, following users are available

@@ -5,17 +5,17 @@ This module implements functionality to make **CRUD operations on multiple gNMI 
 This make it easy to read and manipulate data in gNMI devices.
 
 lighty.io gNMI augments the OpenDaylight network-topology model with the
-[gnmi-topology](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topology-model/src/main/yang/gnmi-topology.yang)
+[gnmi-topology](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/topology-model/src/main/yang/gnmi-topology.yang)
 model. This provides the possibility to connect a gNMI device, by adding a new node with the desired
-[parameters](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topology-model/src/main/yang/gnmi-topology.yang#L67)
+[parameters](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/topology-model/src/main/yang/gnmi-topology.yang#L67)
 to the gnmi-topology in data store (as OpenDaylight NETCONF SBP does).
 
 Once a new node is added, gNMI-south-bound established a connection to the gNMI device and creates a mount point
-containing [GnmiDataBroker](src/main/java/io/lighty/gnmi/southbound/mountpoint/broker/GnmiDataBroker.java), which is
+containing [GnmiDataBroker](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-sb/src/main/java/org/opendaylight/gnmi/southbound/mountpoint/broker/GnmiDataBroker.java), which is
 used for communicating with gNMI device via transactions. GnmiDataBroker also contains
 [schemaContext](https://javadocs.opendaylight.org/org.opendaylight.yangtools/master/org/opendaylight/yangtools/yang/model/api/SchemaContext.html)
 created from capabilities received from the device. All YANG models which the gNMI device will use, should be provided
-in the [GnmiConfiguration](src/main/java/io/lighty/gnmi/southbound/lightymodule/config/GnmiConfiguration.java).
+in the [GnmiConfiguration](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-sb/src/main/java/org/opendaylight/gnmi/southbound/yangmodule/config/GnmiConfiguration.java).
 YANG models could be added to gNMI Southbound module with 3 ways:
  1) Add path to folder containing YANG modules in GnmiConfiguration with property `initialYangsPaths` to json configuration.
     ```
@@ -34,7 +34,7 @@ YANG models could be added to gNMI Southbound module with 3 ways:
         ]
     }
     ```
- 3) Add models in runtime with RPC [upload-yang-model](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-yang-storage-model/src/main/yang/gnmi-yang-storage.yang#L61)
+ 3) Add models in runtime with RPC [upload-yang-model](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/yang-storage-model/src/main/yang/gnmi-yang-storage.yang#L61)
 
 Yang models can be added with any combination of the mentioned methods.
 
@@ -95,9 +95,9 @@ If JSON_IETF is not present in the *supported_encoding* field, the gNMI device c
 
 ## CRUD Example: lighty.io gNMI Southbound w/ lighty.io Controller
 
-This example shows how to programmatically connect lighty gNMI-sb with a gNMI device. First we start lighty.io gNMI, then lighty.io controller and the gNMI device. For the device in this example, [lighty.io gNMI Device Simulator](../lighty-gnmi-device-simulator/README.md) is used.
+This example shows how to programmatically connect lighty gNMI-sb with a gNMI device. First we start lighty.io gNMI, then lighty.io controller and the gNMI device. For the device in this example, [lighty.io gNMI Device Simulator](../../../lighty-applications/lighty-rcgnmi-app-aggregator/lighty-gnmi-device-simulator) is used.
 
-Creating a device connection and CRUD operation, is performed by writing data directly to the MD-SAL data store **without using RESTCONF**. The full example can be found inside the test - [GnmiWithoutRestconfTest](../lighty-gnmi-test/src/test/java/io/lighty/modules/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
+Creating a device connection and CRUD operation, is performed by writing data directly to the MD-SAL data store **without using RESTCONF**. The full example can be found inside the test - [GnmiWithoutRestconfTest](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-test/src/test/java/org/opendaylight/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
 
 1. Initialize lighty.io Controller and lighty.io gNMI:
 
@@ -116,7 +116,7 @@ Creating a device connection and CRUD operation, is performed by writing data di
         gnmiSouthboundModule.start().get();
 ```
 
-2. Connect gNMI device. More about configuring security or extension parameter on gNMI device can be found in the [RCgNMI Documentation](../../../lighty-applications/lighty-rcgnmi-app-aggregator/README.md#how-to-use-rcgnmi-example-app) and in the [gnmi-topology.yang](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topology-model/src/main/yang/gnmi-topology.yang) YANG model.
+2. Connect gNMI device. More about configuring security or extension parameter on gNMI device can be found in the [RCgNMI Documentation](../../../lighty-applications/lighty-rcgnmi-app-aggregator/README.md#how-to-use-rcgnmi-example-app) and in the [gnmi-topology.yang](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/topology-model/src/main/yang/gnmi-topology.yang) YANG model.
 
 ```java
         final Node testGnmiNode = createNode(GNMI_NODE_ID, DEVICE_ADDRESS, DEVICE_PORT, getInsecureSecurityChoice());
@@ -128,7 +128,7 @@ Creating a device connection and CRUD operation, is performed by writing data di
 
 3. Wait until the gNMI device is successfully connected to gNMI-sb. The device is successfully connected, when the status is `NodeState.NodeStatus.READY`.
 
-Device [node-status](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topology-model/src/main/yang/gnmi-topology.yang#L140) is available in operational memory, inside data store.
+Device [node-status](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/topology-model/src/main/yang/gnmi-topology.yang#L140) is available in operational memory, inside data store.
 
 4. Get DOM GnmiDataBroker registered for specific gNMI device. For each successfully registered gNMI device, a new GnmiDataBroker with a device specific schema context is created.
 
@@ -149,7 +149,7 @@ Device [node-status](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topol
                 = domDataTreeReadTransaction.read(LogicalDatastoreType.CONFIGURATION, interfacesYIID).get();
 ```
 
-6. Set data modeled by [gnmi-test-model](../lighty-gnmi-test/src/test/resources/models/plugin_models/gnmi-test-model.yang) to gNMI device
+6. Set data modeled by [gnmi-test-model](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-test/src/test/resources/additional/models/gnmi-test-model.yang) to gNMI device
 ```java
         final YangInstanceIdentifier testLeafListYIID = YangInstanceIdentifier.builder().node(TEST_DATA_CONTAINER_QN).build();
         final ContainerNode testDataContainerNode = getTestDataContainerNode();
@@ -177,7 +177,7 @@ Device [node-status](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topol
 ```
 
 ## Register Client Certificates
-This example shows how to programmatically add certificates for lighty.io gNMI. Certificates keystore should be created before connecting the actual gNMI device. Certificates could be assigned to device, with [keystore-id](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-topology-model/src/main/yang/gnmi-topology.yang#L45) parameter when the mountpoint is being created. YANG RPC and certificates keystore is modeled by [gnmi-certificate-storage.yang](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-certificates-storage-model/src/main/yang/gnmi-certificate-storage.yang)
+This example shows how to programmatically add certificates for lighty.io gNMI. Certificates keystore should be created before connecting the actual gNMI device. Certificates could be assigned to device, with [keystore-id](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/topology-model/src/main/yang/gnmi-topology.yang#L45) parameter when the mountpoint is being created. YANG RPC and certificates keystore is modeled by [gnmi-certificate-storage.yang](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/certificates-storage-model/src/main/yang/gnmi-certificate-storage.yang)
 
 - Invoke RPC for adding certificates to lighty.io gNMI:
 
@@ -186,19 +186,19 @@ This example shows how to programmatically add certificates for lighty.io gNMI. 
                 = getCertificateInput(CERT_ID, CA_VALUE, CLIENT_CERT, CLIENT_KEY, PASSPHRASE);
         lightyController.getServices().getDOMRpcService().invokeRpc(ADD_KEYSTORE_RPC_QN, certificateInput).get();
 ```
-The full example can be found inside the [GnmiWithoutRestconfTest](../lighty-gnmi-test/src/test/java/io/lighty/modules/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
+The full example can be found inside the [GnmiWithoutRestconfTest](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-test/src/test/java/org/opendaylight/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
 
 ## Update YANG Models in Runtime
-When the device requires some YANG models, which are not included in the provided [GnmiConfiguration](src/main/java/io/lighty/gnmi/southbound/lightymodule/config/GnmiConfiguration.java), then those could be added by RPC in runtime. 
+When the device requires some YANG models, which are not included in the provided [GnmiConfiguration](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-sb/src/main/java/org/opendaylight/gnmi/southbound/yangmodule/config/GnmiConfiguration.java), then those could be added by RPC in runtime. 
 
-YANG models should be added **before connecting the gNMI device**. YANG storage and RPC for updating YANG models is modeled by [gnmi-yang-storage.yang](../../../lighty-models/lighty-gnmi-models/lighty-gnmi-yang-storage-model/src/main/yang/gnmi-yang-storage.yang).
+YANG models should be added **before connecting the gNMI device**. YANG storage and RPC for updating YANG models is modeled by [gnmi-yang-storage.yang](https://github.com/opendaylight/gnmi/blob/v3.0.1/models/gnmi-models/yang-storage-model/src/main/yang/gnmi-yang-storage.yang).
 
 - Invoke RPC for Updating YANG models to lighty.io gNMI.
 ```java
         final NormalizedNode yangModelInput = getYangModelInput(YANG_NAME, YANG_BODY, YANG_VERSION);
         lightyController.getServices().getDOMRpcService().invokeRpc(UPLOAD_YANG_RPC_QN, yangModelInput).get();
 ```
-Thefull example can be found inside the [GnmiWithoutRestconfTest](../lighty-gnmi-test/src/test/java/io/lighty/modules/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
+Thefull example can be found inside the [GnmiWithoutRestconfTest](https://github.com/opendaylight/gnmi/blob/v3.0.1/modules/gnmi-test/src/test/java/org/opendaylight/gnmi/test/gnmi/GnmiWithoutRestconfTest.java).
 
 # Contact Us!
 In case of any commercial support requests, [contact us here!](https://pantheon.tech/contact-us/)
