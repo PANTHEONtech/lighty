@@ -22,6 +22,6 @@
     <modules>
         <module>lighty-toaster</module>
         <module>lighty-test-models</module>
-        <module>lighty-example-data-center</module>
+        <module>example-data-center</module>
     </modules>
 </project>
