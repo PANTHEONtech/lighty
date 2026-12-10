@@ -91,7 +91,7 @@
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>io.lighty.core</groupId>
+            <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-controller-springboot</artifactId>
             <version>${project.version}</version>
         </dependency>
