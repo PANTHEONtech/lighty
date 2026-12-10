@@ -32,7 +32,7 @@ RESTCONF web interface is available at URL ```http://localhost:8888/restconf/*``
 * __POST__ ```http://127.0.0.1:8888/restconf/data/example-data-center:device/start```
 
 In this example you invoke an action operating on the container "device" defined by
-[example-data-center](../../lighty-models/test/lighty-example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
+[example-data-center](../../lighty-models/test/example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
 YANG model. In the input you specify "start-at" value.
 The input value is passed as is by action's
 [implementation](./src/main/java/io/lighty/examples/actionsapp/dom/DeviceStartActionImpl.java)
@@ -60,7 +60,7 @@ No data are modified during the execution. The implementation is using DOM API.
 * __POST__ ```http://127.0.0.1:8888/restconf/data/example-data-center:server=server-earth/reset```
 
 In this example you invoke an action operating on the list "reset" defined by
-[example-data-center](../../lighty-models/test/lighty-example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
+[example-data-center](../../lighty-models/test/example-data-center/src/main/yang/example-data-center@2018-08-07.yang)
 YANG model. In the input you specify "reset-at" value.
 The input value is passed as is by action's
 [implementation](./src/main/java/io/lighty/examples/actionsapp/binding/ServerResetActionImpl.java)
