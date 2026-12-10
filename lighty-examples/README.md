@@ -3,7 +3,7 @@
 The best way how to start consume lighty.io services is to check example applications in this project, usage of lighty core components as well as RESTCONF and NETCONF plugins.
 
  * Simple [RESTCONF-NETCONF SDN controller](lighty-community-restconf-netconf-app/README.md).
- * Simple [Spring Boot NETCONF SDN controller](lighty-controller-springboot-netconf/README.md).
+ * Simple [Spring Boot NETCONF SDN controller](lighty-controller-springboot-netconf-app/README.md).
 
 ## Setup controller project
 Typical controller project requires initialization of [ODL core services](../lighty-core/lighty-controller/src/main/java/io/lighty/core/controller/api/LightyServices.java), south-bound plugins and optionally RESTCONF north-bound plugin.

@@ -16,7 +16,7 @@
     </parent>
 
     <groupId>io.lighty.examples</groupId>
-    <artifactId>lighty-controller-springboot</artifactId>
+    <artifactId>lighty-controller-springboot-netconf-app</artifactId>
     <version>25.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
     <description>Demo lighty.io project for SpringBoot</description>
