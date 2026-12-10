@@ -94,7 +94,7 @@
         </dependency>
         <dependency>
             <groupId>io.lighty.examples</groupId>
-            <artifactId>lighty-controller-springboot</artifactId>
+            <artifactId>lighty-controller-springboot-netconf-app</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>

@@ -107,7 +107,7 @@
                                 <artifactId>lighty-community-netty-restconf-app</artifactId>
                                 <artifactId>lighty-community-restconf-actions-app</artifactId>
                                 <artifactId>lighty-community-restconf-netconf-app</artifactId>
-                                <artifactId>lighty-controller-springboot</artifactId>
+                                <artifactId>lighty-controller-springboot-netconf-app</artifactId>
                                 <artifactId>lighty-core-aggregator</artifactId>
                                 <artifactId>lighty-gnmi-device-simulator</artifactId>
                                 <artifactId>lighty-gnmi</artifactId>
