@@ -24,7 +24,7 @@
     <url>https://github.com/PANTHEONtech/lighty</url>
 
     <properties>
-        <application.main.class>io.lighty.examples.controllers.actions.Main</application.main.class>
+        <application.main.class>io.lighty.examples.actionsapp.Main</application.main.class>
         <application.attach.zip>true</application.attach.zip>
         <maven.deploy.skip>true</maven.deploy.skip>
     </properties>

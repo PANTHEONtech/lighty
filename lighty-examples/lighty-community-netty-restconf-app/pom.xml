@@ -24,7 +24,7 @@ and is available at http://www.eclipse.org/legal/epl-v10.html
     <url>https://github.com/PANTHEONtech/lighty</url>
 
     <properties>
-        <application.main.class>io.lighty.controllers.nettyrestconfapp.Main</application.main.class>
+        <application.main.class>io.lighty.examples.nettyrestconfapp.Main</application.main.class>
         <application.attach.zip>true</application.attach.zip>
 
         <maven.deploy.skip>true</maven.deploy.skip>

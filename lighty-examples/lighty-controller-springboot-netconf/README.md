@@ -19,7 +19,7 @@ toaster model from [ODL repository](https://github.com/YangModels/yang/blob/19fe
 This demo utilizes Spring's [method security](https://docs.spring.io/spring-security/reference/servlet/authorization/method-security.html) 
 and [jCasbin](https://github.com/casbin/jcasbin). Web layer injects spring SecurityContext so it is available for other beans in application.  
 
-* __Authentication__ is handled by internal service ``io.lighty.core.controller.springboot.services.UserAccessService`` 
+* __Authentication__ is handled by internal service ``io.lighty.examples.springboot.services.UserAccessService`` 
     using internally stored uername / password credentials.
 * __Authorization__ is handled by jCasbin library using RBAC model example in combination with Spring's Method Security.
   - [authorization model definition](src/main/resources/data/security/authz_model.conf)
@@ -52,7 +52,7 @@ java -jar target/lighty-controller-springboot-25.0.0-SNAPSHOT.jar
 or in any IDE, run main in 
 
 ```
-io.lighty.core.controller.springboot.MainApp
+io.lighty.examples.springboot.MainApp
 ```
 
 
