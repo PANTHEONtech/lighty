@@ -104,6 +104,7 @@
                                 <artifactId>lighty-applications-aggregator</artifactId>
                                 <artifactId>lighty-bgp-community-restconf-app</artifactId>
                                 <artifactId>lighty-community-aaa-restconf-app</artifactId>
+                                <artifactId>lighty-community-netty-restconf-app</artifactId>
                                 <artifactId>lighty-community-restconf-actions-app</artifactId>
                                 <artifactId>lighty-community-restconf-netconf-app</artifactId>
                                 <artifactId>lighty-controller-springboot</artifactId>
