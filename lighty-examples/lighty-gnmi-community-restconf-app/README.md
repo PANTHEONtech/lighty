@@ -4,7 +4,7 @@ network. Application works as standalone SDN controller. It is capable to connec
 devices over RESTCONF north-bound APIs. In this example the gNMI simulator is started as gNMI target and all operations
 are performed on this device.
 
-The application, lighty.io gNMI/RESTCONF is pre-prepared with [Openconfig YANG models](yangs).
+The application, lighty.io gNMI/RESTCONF is pre-prepared with Openconfig YANG models provided by the upstream OpenDaylight gNMI artifacts.
 These models are used by both gNMI application and gNMI device simulator. Device has already preconfigured state
 data specified in [initialStateJsonData.json](simulator/initialStateJsonData.json) JSON file and initial config data in
 [initialConfigJsonData.json.json](simulator/initialConfigJsonData.json).
@@ -15,7 +15,7 @@ This application starts:
 * [Lighty.io Controller](../../lighty-core/lighty-controller) with modules:
   * [lighty.io RESTCONF module](../../lighty-modules/lighty-restconf-nb-community)
   * [lighty.io gNMI module](../../lighty-modules/lighty-gnmi/lighty-gnmi-sb)
-* [lighty.io gNMI device simulator](../../lighty-modules/lighty-gnmi/lighty-gnmi-device-simulator)
+* [lighty.io gNMI device simulator](../../lighty-applications/lighty-rcgnmi-app-aggregator/lighty-gnmi-device-simulator)
 
 ![lighty.io gNMI / RESTCONF architecture](docs/lighty-gnmi-restconf-architecture.png)
 
@@ -28,9 +28,9 @@ In order to build and start and run this example, the lighty.io gNMI/RESTCONF ap
 
 ## How to run use-case
 This example shows how to start [RCgNMI](../../lighty-applications/lighty-rcgnmi-app-aggregator/lighty-rcgnmi-app)
-application and [gNMI simulator](../../lighty-modules/lighty-gnmi/lighty-gnmi-device-simulator) app.
+application and [gNMI simulator](../../lighty-applications/lighty-rcgnmi-app-aggregator/lighty-gnmi-device-simulator) app.
 Next step describes how to perform basic CRUD operations on the gNMI device using RCgNMI app. All RESTCONF requests used
-in this example are provided in [postman-collection](lighty.io gNMI-RESTCONF application.postman_collection.json).
+in this example are provided in [postman-collection](<lighty.io gNMI-RESTCONF application.postman_collection.json>).
 
 Clone lighty repository and build it with maven. Then move to lighty-gnmi-community-restconf-app folder.
 ```
