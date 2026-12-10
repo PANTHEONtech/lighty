@@ -83,26 +83,32 @@
         <dependency>
             <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-community-aaa-restconf-app</artifactId>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-community-restconf-netconf-app</artifactId>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>io.lighty.core</groupId>
             <artifactId>lighty-controller-springboot</artifactId>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-bgp-community-restconf-app</artifactId>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-guice-app</artifactId>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>io.lighty.examples</groupId>
             <artifactId>lighty-community-restconf-actions-app</artifactId>
+            <version>${project.version}</version>
         </dependency>
 
         <!-- Modules -->
