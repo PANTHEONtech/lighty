@@ -97,6 +97,7 @@
                             <publishingServerId>central</publishingServerId>
                             <excludeArtifacts>
                                 <artifactId>example-applications-aggregator</artifactId>
+                                <artifactId>example-data-center</artifactId>
                                 <artifactId>integration-tests-aaa</artifactId>
                                 <artifactId>integration-tests</artifactId>
                                 <artifactId>lighty-aaa-aggregator</artifactId>
@@ -122,6 +123,7 @@
                                 <artifactId>lighty-rnc-aggregator</artifactId>
                                 <artifactId>lighty-rnc-app-docker</artifactId>
                                 <artifactId>lighty-rnc-app</artifactId>
+                                <artifactId>lighty-test-models</artifactId>
                                 <artifactId>lighty-tests-report</artifactId>
                             </excludeArtifacts>
                         </configuration>

@@ -234,6 +234,7 @@
         <dependency>
             <groupId>io.lighty.models.test</groupId>
             <artifactId>lighty-test-models</artifactId>
+            <version>${project.version}</version>
             <scope>test</scope>
         </dependency>
       <dependency>
@@ -245,20 +246,4 @@
             <artifactId>restconf-server-jaxrs</artifactId>
         </dependency>
     </dependencies>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-jar-plugin</artifactId>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>test-jar</goal>
-                        </goals>
-                    </execution>
-                </executions>
-            </plugin>
-        </plugins>
-    </build>
 </project>
