@@ -30,7 +30,7 @@ class SampleConfigTest {
         assertTrue(lightyController.start().get(TIME_OUT, TimeUnit.SECONDS));
 
         final int loadedModulesSize = lightyController.getServices().getDOMSchemaService().getGlobalContext()
-            .getModules().size();
+            .getModuleStatements().size();
         assertTrue(lightyController.shutdown(TIME_OUT, TimeUnit.SECONDS));
 
         assertEquals(26, loadedModulesSize);
@@ -42,7 +42,7 @@ class SampleConfigTest {
         assertTrue(lightyController.start().get(TIME_OUT, TimeUnit.SECONDS));
 
         final int loadedModulesSize = lightyController.getServices().getDOMSchemaService().getGlobalContext()
-            .getModules().size();
+            .getModuleStatements().size();
         assertTrue(lightyController.shutdown(TIME_OUT, TimeUnit.SECONDS));
 
         assertEquals(26, loadedModulesSize);
